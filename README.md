@@ -2,7 +2,7 @@
 
 A comprehensive, interactive physics simulation built with React that demonstrates various physical phenomena including mechanics, thermodynamics, electromagnetism, waves, and optics.
 
-## 🌟 Features
+##  Features
 
 ### Interactive Physics Engine
 - **Real-time particle simulation** with accurate physics calculations
@@ -13,34 +13,34 @@ A comprehensive, interactive physics simulation built with React that demonstrat
 
 ### Physics Domains
 
-#### 🔧 Classical Mechanics
+#### Classical Mechanics
 - **Gravitational Forces**: Newtonian gravity with adjustable gravitational constant
 - **Spring Systems**: Harmonic oscillators with configurable spring constants
 - **Collision Physics**: Elastic and inelastic collisions with variable restitution
 - **Rotating Reference Frames**: Coriolis and centrifugal force effects
 
-#### 🌡️ Thermodynamics
+####  Thermodynamics
 - **Heat Transfer**: Energy exchange between particles during collisions
 - **Temperature Calculation**: Real-time kinetic energy-based temperature
 - **Pressure Monitoring**: Wall collision-based pressure calculations
 - **Gas Simulation**: Ideal gas behavior demonstration
 
-#### ⚡ Electromagnetism
+#### Electromagnetism
 - **Electrostatic Forces**: Coulomb's law implementation with charged particles
 - **Magnetic Fields**: Lorentz force effects on moving charged particles
 - **Adjustable Field Strength**: Real-time electromagnetic parameter control
 
-#### 🌊 Wave Physics
+#### Wave Physics
 - **Mechanical Waves**: Transverse wave propagation simulation
 - **Driven Oscillations**: Periodic forcing with adjustable frequency
 - **Wave Interference**: Multiple oscillator interactions
 
-#### 🔍 Optics
+#### Optics
 - **Light Ray Simulation**: Photon-like particle behavior
 - **Lens Systems**: Converging lenses with adjustable focal lengths
 - **Refraction Effects**: Snell's law implementation
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js (version 14 or higher)
@@ -67,7 +67,7 @@ A comprehensive, interactive physics simulation built with React that demonstrat
 4. **Open your browser**
    Navigate to `http://localhost:5173` to view the application
 
-## 🎮 How to Use
+## How to Use
 
 ### Basic Interaction
 1. **Add Particles**: Click anywhere on the black canvas to add particles
@@ -121,7 +121,7 @@ The bottom panel shows live calculations:
 - **Temperature**: Thermodynamic temperature based on kinetic energy
 - **Pressure**: Pressure on walls from particle collisions
 
-## 🔬 Physics Implementation
+##  Physics Implementation
 
 ### Force Calculations
 The simulator implements accurate physics equations:
@@ -140,7 +140,7 @@ The simulator implements accurate physics equations:
 - Temperature: T ∝ ⟨KE⟩ (average kinetic energy)
 - Pressure: P = Σ(Δp) / (A × Δt) (momentum transfer to walls)
 
-## 🛠️ Technical Details
+## Technical Details
 
 ### Built With
 - **React 18**: Modern React with hooks
@@ -163,7 +163,7 @@ src/
 - **Canvas rendering**: Hardware-accelerated graphics
 - **Memory management**: Proper cleanup of animation frames
 
-## 🎯 Educational Applications
+## Educational Applications
 
 ### Physics Education
 - **Demonstrate Conservation Laws**: Energy and momentum conservation
@@ -177,7 +177,7 @@ src/
 - **Research**: Prototype testing for physics simulations
 - **Self-Learning**: Interactive exploration of physics principles
 
-## 🔧 Customization
+## Customization
 
 ### Adding New Physics
 1. Extend the `Particle` class with new force calculations
@@ -190,7 +190,7 @@ src/
 - Adjust particle colors in the `Particle` constructor
 - Modify canvas rendering in the `draw()` method
 
-## 📊 Data Export
+## Data Export
 
 The simulator can export time-series data including:
 - Energy values (kinetic, potential, total)
@@ -198,7 +198,7 @@ The simulator can export time-series data including:
 - System parameters over time
 - Particle positions and velocities
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 - **Performance**: Reduce particle count if simulation slows down
@@ -210,7 +210,7 @@ The simulator can export time-series data including:
 - JavaScript enabled
 - Recommended: Chrome, Firefox, Safari, Edge
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Areas for improvement:
 - Additional physics systems (fluid dynamics, quantum mechanics)
@@ -218,17 +218,17 @@ Contributions are welcome! Areas for improvement:
 - Performance optimizations
 - Mobile responsiveness improvements
 
-## 📝 License
+##  License
 
 This project is open source and available under the MIT License.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Physics equations based on standard textbook formulations
 - Numerical methods inspired by computational physics literature
 - UI design follows modern web application patterns
 
-## 📞 Support
+##  Support
 
 For questions, issues, or suggestions:
 - Open an issue on the repository
@@ -237,4 +237,4 @@ For questions, issues, or suggestions:
 
 ---
 
-**Enjoy exploring physics through interactive simulation!** 🚀
+**Enjoy exploring physics through interactive simulation!** 
